@@ -60,8 +60,128 @@ uri = "file://attached_assets/generated_images/dagger_hack.png"
 type = "image"
 title = "dagger hack"
 
+[[generated]]
+id = "e2_Q_WMNY-2Swc_gVFSRP"
+uri = "file://attached_assets/generated_images/dagger_storm.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "pOshWRYysD-_fY846Wc2K"
+uri = "file://attached_assets/generated_images/dagger_strength.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "AYbroapuMW8kUZ-nSWLf3"
+uri = "file://attached_assets/generated_images/dagger_jungle.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "-LG5INkZT_JnB4VgIICSc"
+uri = "file://attached_assets/generated_images/dagger_life.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "gt5etVPSpj6Lg6lvzZKaV"
+uri = "file://attached_assets/generated_images/dagger_lucky.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "GLI7UDM4Dg2Hj5o5UNX_m"
+uri = "file://attached_assets/generated_images/dagger_mafia.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "CdXqGHbrwYbRPRhgnKNnj"
+uri = "file://attached_assets/generated_images/dagger_midas.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "El9y0dzNfuXlS1Y7FSjju"
+uri = "file://attached_assets/generated_images/dagger_mirror.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Vy054ucaDxFdYFJg61XtP"
+uri = "file://attached_assets/generated_images/dagger_pirate.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "xmuOT1xWpOrlOOPnOzRzl"
+uri = "file://attached_assets/generated_images/dagger_speed.png"
+type = "image"
+title = "generated_image"
+
 [[outputs]]
 id = "qQGoguHMO3WjS8Uu_38yr"
 uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D.zip"
 type = "unspecified"
 title = "DaggerSmp Texture Pack (10 daggers with real 3D depth)"
+
+[[outputs]]
+id = "lXKje2QInE9cYJguB1Vt2"
+uri = "file://attached_assets/generated_images/dagger_jungle.png"
+type = "image"
+title = "Jungle Dagger"
+
+[[outputs]]
+id = "9GvONGvTuNKp81la5A1Sc"
+uri = "file://attached_assets/generated_images/dagger_life.png"
+type = "image"
+title = "Life Dagger"
+
+[[outputs]]
+id = "rNghGA2ltCux4SI8Q1li5"
+uri = "file://attached_assets/generated_images/dagger_lucky.png"
+type = "image"
+title = "Lucky Dagger"
+
+[[outputs]]
+id = "8-pXkFAxG4vxrOtWJkqGe"
+uri = "file://attached_assets/generated_images/dagger_mafia.png"
+type = "image"
+title = "Mafia Dagger"
+
+[[outputs]]
+id = "cJ0IsmtDjeRH9o8lDnLHI"
+uri = "file://attached_assets/generated_images/dagger_midas.png"
+type = "image"
+title = "Midas Dagger"
+
+[[outputs]]
+id = "vahV7tV6It3ADPy4fvMIH"
+uri = "file://attached_assets/generated_images/dagger_mirror.png"
+type = "image"
+title = "Mirror Dagger"
+
+[[outputs]]
+id = "SGOFEw-U-zPXS_fHeH8D-"
+uri = "file://attached_assets/generated_images/dagger_pirate.png"
+type = "image"
+title = "Pirate Dagger"
+
+[[outputs]]
+id = "umVq-_5sorfsgpBL5vVq_"
+uri = "file://attached_assets/generated_images/dagger_speed.png"
+type = "image"
+title = "Speed Dagger"
+
+[[outputs]]
+id = "ZK_FP0rNva3AsGe60D60G"
+uri = "file://attached_assets/generated_images/dagger_storm.png"
+type = "image"
+title = "Storm Dagger"
+
+[[outputs]]
+id = "UbENlxRFCeVDId_canB__"
+uri = "file://attached_assets/generated_images/dagger_strength.png"
+type = "image"
+title = "Strength Dagger"
