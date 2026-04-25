@@ -239,3 +239,9 @@ id = "GZLRTl49cdGyyF9yY4Dy-"
 uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v5.zip"
 type = "unspecified"
 title = "DaggerSmp v5 — Internal gaps filled"
+
+[[outputs]]
+id = "1eeK-t-pz4KD0L2kPN9Ed"
+uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v6.zip"
+type = "unspecified"
+title = "DaggerSmp v6 — Real voxel 3D models with custom UV"
