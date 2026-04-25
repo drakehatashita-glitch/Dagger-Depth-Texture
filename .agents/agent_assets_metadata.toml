@@ -233,3 +233,9 @@ id = "o2l6iBQKMKVJMyrW9OS0V"
 uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v4.zip"
 type = "unspecified"
 title = "DaggerSmp v4 — Fixed broken 3D shape"
+
+[[outputs]]
+id = "GZLRTl49cdGyyF9yY4Dy-"
+uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v5.zip"
+type = "unspecified"
+title = "DaggerSmp v5 — Internal gaps filled"
