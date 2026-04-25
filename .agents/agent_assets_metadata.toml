@@ -221,3 +221,9 @@ id = "aKeAQizrdraUJGbp4F6DE"
 uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v2.zip"
 type = "unspecified"
 title = "DaggerSmp Texture Pack — Hilt-Down + No Glow"
+
+[[outputs]]
+id = "-XSJ9DlUOWM-4ajY0IEOA"
+uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v3.zip"
+type = "unspecified"
+title = "DaggerSmp — v3 (Repositioned + 3D depth model)"
