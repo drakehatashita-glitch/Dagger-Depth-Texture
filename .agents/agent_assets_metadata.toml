@@ -120,6 +120,36 @@ uri = "file://attached_assets/generated_images/dagger_speed.png"
 type = "image"
 title = "generated_image"
 
+[[generated]]
+id = "gweQJxo4CQDF0itTnawY0"
+uri = "file://attached_assets/generated_images/dagger_titan.png"
+type = "image"
+title = "dagger_titan"
+
+[[generated]]
+id = "8oGDwh-7cdiqFt8wF-Z4-"
+uri = "file://attached_assets/generated_images/dagger_toxic.png"
+type = "image"
+title = "dagger_toxic"
+
+[[generated]]
+id = "fgLje-l-jfP5tvD9yz4zn"
+uri = "file://attached_assets/generated_images/dagger_vampire.png"
+type = "image"
+title = "dagger_vampire"
+
+[[generated]]
+id = "xR-kPiUiUQSTlOeJxj7IG"
+uri = "file://attached_assets/generated_images/dagger_void.png"
+type = "image"
+title = "dagger_void"
+
+[[generated]]
+id = "9KsBy4ncD-dOtmH6t-Zyx"
+uri = "file://attached_assets/generated_images/dagger_wind.png"
+type = "image"
+title = "dagger_wind"
+
 [[outputs]]
 id = "qQGoguHMO3WjS8Uu_38yr"
 uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D.zip"
@@ -185,3 +215,9 @@ id = "UbENlxRFCeVDId_canB__"
 uri = "file://attached_assets/generated_images/dagger_strength.png"
 type = "image"
 title = "Strength Dagger"
+
+[[outputs]]
+id = "aKeAQizrdraUJGbp4F6DE"
+uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v2.zip"
+type = "unspecified"
+title = "DaggerSmp Texture Pack — All 25 Daggers Improved"
