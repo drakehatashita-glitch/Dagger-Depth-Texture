@@ -1,0 +1,67 @@
+uploads = []
+
+[[generated]]
+id = "JImcf97ASNud649OMEDNh"
+uri = "file://attached_assets/generated_images/dagger_arachnid.png"
+type = "image"
+title = "dagger arachnid"
+
+[[generated]]
+id = "S_wlHMsxt66-Ky5nCyfvL"
+uri = "file://attached_assets/generated_images/dagger_chance.png"
+type = "image"
+title = "dagger chance"
+
+[[generated]]
+id = "crW4ssxou34-NYAHYpOlv"
+uri = "file://attached_assets/generated_images/dagger_crimson.png"
+type = "image"
+title = "dagger crimson"
+
+[[generated]]
+id = "Yy1oXdeMjzK81BKyec_21"
+uri = "file://attached_assets/generated_images/dagger_darkness.png"
+type = "image"
+title = "dagger darkness"
+
+[[generated]]
+id = "HAhHR6dezP6k9MXshyUPw"
+uri = "file://attached_assets/generated_images/dagger_earth.png"
+type = "image"
+title = "dagger earth"
+
+[[generated]]
+id = "3Z0mGvbdgzy4z306AcrF8"
+uri = "file://attached_assets/generated_images/dagger_frost.png"
+type = "image"
+title = "dagger frost"
+
+[[generated]]
+id = "srnBubfZEVUVIi3qMaE2F"
+uri = "file://attached_assets/generated_images/dagger_ghost.png"
+type = "image"
+title = "dagger ghost"
+
+[[generated]]
+id = "TtKF-Qj7TO7UFaQPMuiuA"
+uri = "file://attached_assets/generated_images/dagger_gravity.png"
+type = "image"
+title = "dagger gravity"
+
+[[generated]]
+id = "tM86JcW2SiOz2ESUwEJGQ"
+uri = "file://attached_assets/generated_images/dagger_guardian.png"
+type = "image"
+title = "dagger guardian"
+
+[[generated]]
+id = "kP4EGKTO2h_qzDaxXtQbQ"
+uri = "file://attached_assets/generated_images/dagger_hack.png"
+type = "image"
+title = "dagger hack"
+
+[[outputs]]
+id = "qQGoguHMO3WjS8Uu_38yr"
+uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D.zip"
+type = "unspecified"
+title = "DaggerSmp Texture Pack (10 daggers with real 3D depth)"
