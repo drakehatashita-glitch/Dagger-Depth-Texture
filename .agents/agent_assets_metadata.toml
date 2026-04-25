@@ -227,3 +227,9 @@ id = "-XSJ9DlUOWM-4ajY0IEOA"
 uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v3.zip"
 type = "unspecified"
 title = "DaggerSmp — v3 (Repositioned + 3D depth model)"
+
+[[outputs]]
+id = "o2l6iBQKMKVJMyrW9OS0V"
+uri = "file://attached_assets/DaggerSmp_Texture_Pack_3D_v4.zip"
+type = "unspecified"
+title = "DaggerSmp v4 — Fixed broken 3D shape"
